@@ -1,4 +1,4 @@
-**Hi, I'm Sani 👋**
+# Hi, I'm Sani 👋
 
 I'm a Computer Science graduate (First Class, APIIT / Staffordshire University) working where AI meets security. For my final-year project I built a multimodal deepfake detection system that checks spatial, temporal and background consistency.
 
@@ -10,7 +10,7 @@ Before that I spent about a year and a half in cybersecurity at Safe Eye, starti
 
 - 👯 I'm looking to collaborate on AI, AI security, deepfake detection and community tech projects
 
-- 🤔 I'm looking for help with building production-ready GenAI apps
+- 🎯 Goal: building production-ready GenAI apps with security in mind
 
 - 💬 Ask me about deepfake detection, cybersecurity and building tech communities
 
